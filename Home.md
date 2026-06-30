@@ -1,3 +1,7 @@
+ 
+<p align="center">
+  <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1731170/bc6a38f1f482c6d809bba4d99ce1673052496d81/header.jpg?t=1774475246" alt="Header Image">
+</p>
 #  Welcome to Space Defender - A game in space where aliens fight each other
 
 ## Team Name:Space Rangers
