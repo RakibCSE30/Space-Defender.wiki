@@ -20,6 +20,13 @@
 5.Md. Abtahi Abid(374)
 
 
+## 4. User Interface
+
+### A. Main Menu Screen
+- **Visuals:** Dark space background with stars and a glowing spaceship icon.
+- **Buttons:** "START MISSION", "OPTIONS", "QUIT".
+- **Sound:** Sci-fi electronic music.
+
 ### B. Gameplay Screen
 - **Visuals:** Player spaceship at the bottom, enemy aliens and meteors falling from the top.
 - **UI Elements:**
@@ -36,4 +43,3 @@
 - **Visuals:** Red flashing background with "MISSION FAILED" text.
 - **Buttons:** "RETRY", "MAIN MENU".
 - **Sound:** Explosion and alarm sound.
-
