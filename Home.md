@@ -20,11 +20,20 @@
 5.Md. Abtahi Abid(374)
 
 
+### B. Gameplay Screen
+- **Visuals:** Player spaceship at the bottom, enemy aliens and meteors falling from the top.
+- **UI Elements:**
+  - Top-left: Health bar (green to red).
+  - Top-right: Score and Level number.
+- **Sound:** Laser firing sound and explosion sound on hit.
 
-## 4. User Interface
+### C. Pause Screen
+- **Visuals:** Semi-transparent overlay on the gameplay screen.
+- **Buttons:** "RESUME", "RESTART", "MAIN MENU".
+- **Sound:** Pause tone (short beep).
 
-### A. Main Menu Screen
-- **Visuals:** Dark space background with stars and a glowing spaceship icon.
-- **Buttons:** "START MISSION", "OPTIONS", "QUIT".
-- **Sound:** Sci-fi electronic music.
+### D. Game Over Screen
+- **Visuals:** Red flashing background with "MISSION FAILED" text.
+- **Buttons:** "RETRY", "MAIN MENU".
+- **Sound:** Explosion and alarm sound.
 
