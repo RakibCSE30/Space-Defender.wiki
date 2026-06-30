@@ -18,3 +18,13 @@
 4.Maimuna Tasnim Nusaiba(394)
 
 5.Md. Abtahi Abid(374)
+
+
+
+## 4. User Interface
+
+### A. Main Menu Screen
+- **Visuals:** Dark space background with stars and a glowing spaceship icon.
+- **Buttons:** "START MISSION", "OPTIONS", "QUIT".
+- **Sound:** Sci-fi electronic music.
+
